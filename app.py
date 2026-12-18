@@ -2,10 +2,11 @@ from pathlib import Path
 import datetime as dt,json,hashlib
 import streamlit as st
 import engine
-st.set_page_config(page_title='Developer Tool Reliability Monitor',page_icon='🔎',layout='wide')
+st.set_page_config(page_title='IssueLantern | Review Playbook',page_icon='📋',layout='wide')
 st.markdown('''<style>.block-container{max-width:1120px;padding-top:2.4rem}h1{font-size:2.6rem!important;letter-spacing:-.06rem}div[data-testid="stMetric"]{border:1px solid #dbe4e3;padding:14px;border-radius:10px;background:#f5f8f6}div[data-testid="stCaptionContainer"]{line-height:1.5}footer{visibility:hidden}</style>''',unsafe_allow_html=True)
-st.caption('DEVELOPER TOOL RELIABILITY MONITOR · REVIEW WORKSPACE')
-st.title('Which reports need a closer look?')
+st.caption('ISSUELANTERN / REVIEW WORKSPACE')
+st.markdown('''<style>@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap');.stApp{background:#F2F0E8;color:#18243B}.stApp p,.stApp label,.stApp input,.stApp button{font-family:'IBM Plex Sans',sans-serif}h1,h2,h3{font-family:'Barlow Condensed',sans-serif!important;color:#2145A6!important}h1{font-size:3.3rem!important;line-height:1.05!important}div[data-testid="stMetric"]{background:#fff!important;border:1px dashed #B8C5E9!important;border-radius:0!important}button[kind="primary"]{background:#2145A6!important;color:#F2F0E8!important;border-color:#2145A6!important}a{color:#2145A6!important}.playbook{background:#2145A6;color:#F2F0E8;padding:1.2rem 1.5rem;border-bottom:1px dashed #B8C5E9;font-family:'Barlow Condensed',sans-serif;font-size:1.5rem;letter-spacing:.04em}@media(max-width:600px){h1{font-size:2.4rem!important}.playbook{font-size:1.1rem}}</style><div class="playbook">ISSUELANTERN &nbsp; / &nbsp; 01 READ &nbsp; / &nbsp; 02 CHECK &nbsp; / &nbsp; 03 MAKE THE CALL</div>''',unsafe_allow_html=True)
+st.title('Your next call starts here.')
 st.write('Turn reports about Python, Node.js and VS Code into a source-linked review packet for your next planning meeting.')
 st.caption('The model suggests what to review. You decide what belongs in the team’s work queue.')
 with st.container(border=True):
