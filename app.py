@@ -78,7 +78,7 @@ else:
   with st.expander(f'Check {len(rejected)} rows that could not be used'):
    for x in rejected:st.write(f'Row {x["row"]}: {x["reason"]}')
  a,b=st.columns(2)
- a.download_button('Download readable report',engine.report_html(results,rejected),file_name='developer_tool_review.html',mime='text/html')
+ a.download_button('Download readable report',engine.report_html(results,rejected).replace(b'Developer Tool Review Packet',b'IssueLantern / Review Playbook').replace(b'#1b3440',b'#18243B').replace(b'#f6f7f3',b'#F2F0E8').replace(b'#276b65',b'#2145A6').replace(b'#17656d',b'#2145A6').replace(b'#ccd7d8',b'#B8C5E9').replace(b'#c3d2d2',b'#2145A6').replace(b'border-radius:12px',b'border-radius:0').replace(b'</style>',b'h1{color:#2145A6;border-bottom:1px dashed #B8C5E9;padding-bottom:18px}.tag{letter-spacing:.04em}article{border-style:dashed}</style>'),file_name='developer_tool_review.html',mime='text/html')
  b.download_button('Download work queue (CSV)',engine.csv_bytes(results),file_name='developer_tool_work_queue.csv',mime='text/csv')
  a,b=st.columns([2,1])
  search=a.text_input('Find a report',placeholder='Search by title, source or issue ID');route=b.selectbox('Show reports',['All reports']+list(engine.ROUTES.values()))
